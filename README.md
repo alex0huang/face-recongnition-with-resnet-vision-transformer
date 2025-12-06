@@ -1,9 +1,91 @@
+[English](#english) | [中文](#chinese)
+
+<a name="english"></a>
+# Face Recognition Model Architecture Comparison
+
+This project compares the performance of three different face recognition model architectures:
+1. **ResNet18** (Random Initialization)
+2. **ResNet18** (ImageNet Pre-trained)
+3. **Vision Transformer** (ViT-B/16, ImageNet Pre-trained)
+
+## Project Structure
+
+```
+.
+├── project.ipynb              # Main experiment code (Jupyter Notebook)
+├── README.md                  # Project documentation
+├── .gitignore                 # Git ignore configuration
+├── quantitative_comparison.csv  # Quantitative analysis results table
+├── training_curves.png          # Training curves comparison plot
+├── performance_metrics.png      # Performance metrics comparison plot
+├── confusion_matrices.png       # Confusion matrices plot
+└── confidence_analysis.png      # Prediction confidence analysis plot
+```
+
+## Requirements
+
+- Python 3.7+
+- PyTorch 1.12+
+- torchvision
+- scikit-learn
+- matplotlib
+- seaborn
+- pandas
+- tqdm
+- PIL (Pillow)
+
+## Installation
+
+```bash
+pip install torch torchvision scikit-learn matplotlib seaborn pandas tqdm pillow
+```
+
+## Usage
+
+1. Open the `project.ipynb` file.
+2. Execute all cells in order.
+3. The experiment will automatically run the training and comparative analysis for all three models.
+
+## Experiment Configuration
+
+- **Dataset**: Face recognition dataset (multiple person classes)
+- **Train/Val Split**: 80% / 20%
+- **Batch Size**: Automatically adjusted based on GPU memory
+- **Epochs**: 30
+- **Optimizer**: Adam (lr=0.001)
+- **LR Scheduler**: ReduceLROnPlateau
+
+## Results
+
+Upon completion, the experiment generates:
+- Quantitative comparison table (CSV format)
+- Training curves comparison plot
+- Performance metrics comparison plot
+- Confusion matrices
+- Prediction confidence analysis plot
+
+## Model Files
+
+The best models from training are saved as:
+- `ResNet18_Random_best.pth`
+- `ResNet18_Pretrained_best.pth`
+- `ViT_Pretrained_best.pth`
+
+**Note**: Model files are large and have been added to `.gitignore`. They will not be uploaded to GitHub.
+
+## License
+
+MIT License
+
+---
+
+<a name="chinese"></a>
 # 人脸识别模型架构对比实验
 
 本项目对比了三种不同的人脸识别模型架构的性能：
-1. ResNet18 (随机初始化)
-2. ResNet18 (ImageNet预训练)
-3. Vision Transformer (ViT-B/16, ImageNet预训练)
+1. **ResNet18** (随机初始化)
+2. **ResNet18** (ImageNet预训练)
+3. **Vision Transformer** (ViT-B/16, ImageNet预训练)
 
 ## 项目结构
 
@@ -70,11 +152,6 @@ pip install torch torchvision scikit-learn matplotlib seaborn pandas tqdm pillow
 
 **注意**: 模型文件较大，已添加到 `.gitignore` 中，不会上传到GitHub。
 
-## 作者
-
-人脸识别模型对比实验
-
 ## 许可证
 
 MIT License
-
